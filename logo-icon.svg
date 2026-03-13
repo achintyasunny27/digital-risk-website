@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="IDR logo icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6a00"/>
+      <stop offset="100%" stop-color="#ff8c42"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#fff" />
+  <path d="M46 26 L82 44 V80 L46 62 Z" fill="url(#g)" />
+  <path d="M46 26 L46 62 L10 44 L10 8 Z" fill="#0d0d0d" opacity="0.85" />
+  <path d="M82 44 L82 80 L46 62 L46 26 Z" fill="#0d0d0d" opacity="0.45" />
+  <path d="M10 44 L46 62 L82 44 L46 26 Z" fill="none" stroke="#0d0d0d" stroke-width="4" stroke-linejoin="round" />
+</svg>
